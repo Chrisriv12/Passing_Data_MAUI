@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Passing_Data.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label
+                Text="Chrisnel Rivera - Add and Subtract"
+                FontSize="24"
+                HorizontalOptions="Center" />
+
+            <Label Text="First Value" FontSize="18" />
+            <Entry x:Name="txtSecond"  Keyboard="Numeric"/>
+
+            <Label Text="Second Value" FontSize="18" />
+            <Entry x:Name="txtFirst" Keyboard="Numeric"/>
+
+            <Grid ColumnSpacing="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <Button 
+                Text="Addition"
+                Grid.Column="0"
+                Clicked="OnAdditionClicked" />
+
+                <Button 
+                Text="Subtraction"
+                Grid.Column="1"                
+                Clicked="OnSubtractionClicked" />
+            </Grid>
+
+            <Label 
+                x:Name="lblMessage"
+                FontSize="20"
+                TextColor="Red"
+                HorizontalOptions="Center" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
